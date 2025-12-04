@@ -1,0 +1,2014 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="noticias.js"></script>
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cbtis14 | Acapulco</title>
+    <link rel="icon" href="logocebetis.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+    
+    
+</head>
+
+<body>
+
+    <div id="zona-hover"></div>
+
+    <div id="panel">
+        <h2>Ayuda</h2>
+        <p style="text-align:center;"></p>
+        <div class="panel-opcion">Valoración de docente</div>
+        <div class="panel-opcion">Comentarios o quejas</div>
+        <div class="panel-opcion">Tu opinión</div>
+        
+        <!-- NUEVO BOTÓN DE INICIO DE SESIÓN -->
+        <div class="panel-opcion" id="loginPanelBtn">Iniciar sesión</div>
+    </div>
+
+    <header>
+        <nav>
+                <div id="hamburguesa-btn" onclick="togglePanel()">
+            <i class="fas fa-bars"></i> </div>
+
+            <div class="logo-contenedor">
+            <h2 class="logo">CBTis14</h2>
+            <p class="nombre-completo">Amelia Robles Ávila</p>
+        </div>
+        
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#historia">Historia</a></li>
+                <li><a href="#calendario">Calendario</a></li>
+                <li><a href="#Noticias">Noticias</a></li>
+                <li><a href="#Oferta Educativa">Oferta Educativa</a></li>
+                <li><a href="#nuestra">Nuestra Escuela</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-top-logo">
+        <img src="logocebetis.png" alt="CBTis 14">
+        <span>Excelencia Tecnológica</span>
+    </div>
+        <div class="hero-content">
+            <h1>Bienvenido a la página oficial<br> CBTis 14</h1>
+            <p class="descripcion">
+                Te damos la bienvenida a CBTis 14, conoce nuestra oferta educativa, noticias, historia y toda la
+            información que necesites para formar parte de nuestra comunidad.
+            </p>
+        </div>
+
+        <div class="hero-right">
+            
+            <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+
+        <div class="swiper-slide">
+            <img src="cbtis.png" alt="Imagen 1">
+        </div>
+
+        <div class="swiper-slide">
+            <img src="cb.png" alt="Imagen 2">
+        </div>
+
+        <div class="swiper-slide">
+            <img src="rally.png" alt="Imagen 3">
+        </div>
+        <div class="swiper-slide">
+            <img src="c.png" alt="Imagen 4">
+        </div>
+        <div class="swiper-slide">
+            <img src="a.png" alt="Imagen 5">
+        </div>
+
+    </div>
+
+    
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+
+    
+    <div class="swiper-pagination"></div>
+</div>
+
+        </div>
+    </section>
+
+    <section id="historia" class="seccion historia-moderna">
+        <h1 class="oferta-header"> Historia</h1>
+    <div class="historia-header">
+        <h2>📜 Nuestra Historia</h2>
+        <p class="historia-subtitulo">50 años de excelencia educativa en Acapulco</p>
+    </div>
+
+    <!-- LÍNEA DEL TIEMPO PRINCIPAL -->
+    <div class="timeline-master">
+        <!-- AÑO 1972 - FUNDACIÓN -->
+        <div class="timeline-event">
+            <div class="event-year">1972</div>
+            <div class="event-card">
+                <div class="event-icon">🏛️</div>
+                <h3>Nacimiento del CBTIS 14</h3>
+                <p><strong>2 de septiembre de 1972</strong> - La escuela nace como una institución de educación especial en la Avenida Ejido.</p>
+                
+                <div class="historia-imagenes-grid">
+                    <div class="imagen-historia">
+                        <img src="WhatsApp Image 2025-11-30 at 9.50.33 PM.jpeg" alt="Fundación CBTIS 14" 
+                             onclick="ampliarImagen(this.src, 'Fundación CBTIS 14 - 1972')">
+                        <div class="imagen-desc">Primera ubicación en Av. Ejido</div>
+                    </div>
+                </div>
+                
+                <div class="event-details">
+                    <p>Originalmente funcionaba en el turno vespertino de la Técnica No. 1, impartiendo:</p>
+                    <ul class="especialidades-lista">
+                        <li>✂️ Corte y Confección</li>
+                        <li>📝 Secretariado Ejecutivo Bilingüe</li>
+                        <li>📊 Contabilidad</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- CRECIMIENTO Y EVOLUCIÓN -->
+        <div class="timeline-event">
+            <div class="event-year">1980s</div>
+            <div class="event-card">
+                <div class="event-icon">📈</div>
+                <h3>Crecimiento y Evolución</h3>
+                <p>Los talleres originales dieron paso a nuevas especialidades que se incorporarían en los años posteriores, permitiendo que el CBTIS 14 creciera en infraestructura y prestigio.</p>
+                
+                <div class="historia-imagenes-grid">
+                    <div class="imagen-historia">
+                        <img src="WhatsApp Image 2025-11-30 at 9.50.32PM.jpeg" alt="Crecimiento CBTIS 14" 
+                             onclick="ampliarImagen(this.src, 'Crecimiento del CBTIS 14')">
+                        <div class="imagen-desc">Expansión de la institución</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- FUNDADORES -->
+        <div class="timeline-event highlight">
+            <div class="event-year">Fundadores</div>
+            <div class="event-card">
+                <div class="event-icon">👥</div>
+                <h3>Pioneros de la Institución</h3>
+                
+                <div class="fundadores-imagen">
+                    <img src="1.jpeg" alt="Directores históricos CBTIS 14" 
+                         onclick="ampliarImagen(this.src, 'Directores históricos del CBTIS 14')">
+                    <div class="imagen-desc">Liderazgo histórico de la institución</div>
+                </div>
+                
+                <div class="fundadores-container">
+                    <div class="fundadores-columna">
+                        <h4><i class="fas fa-users"></i> Administrativos Fundadores</h4>
+                        <div class="fundador-lista">
+                            <div class="fundador-item">• Yolanda Salgado Salgado</div>
+                            <div class="fundador-item">• Salvador Vázquez Ortiz</div>
+                            <div class="fundador-item">• Jesús Torres Sánchez</div>
+                            <div class="fundador-item">• Roberto Clemente Reyes Morales</div>
+                            <div class="fundador-item">• Nicolás Castillo Navarrete</div>
+                        </div>
+                    </div>
+                    
+                    <div class="fundadores-columna">
+                        <h4><i class="fas fa-chalkboard-teacher"></i> Docentes Fundadores</h4>
+                        <div class="fundador-lista">
+                            <div class="fundador-item">• Antonio Salgado Morgan</div>
+                            <div class="fundador-item">• Alberto Chazal Ramírez</div>
+                            <div class="fundador-item">• Abdón Díaz Labra</div>
+                            <div class="fundador-item">• Ángel Salas Romero</div>
+                            <div class="fundador-item">• Indelfonso Morales</div>
+                            <div class="fundador-item">• Jesús Inzunza Chávez</div>
+                            <div class="fundador-item">• Maricela Ruiz Massieu</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- LINEA DE TIEMPO DE DIRECTORES -->
+        <div class="timeline-event">
+            <div class="event-year">Liderazgo</div>
+            <div class="event-card">
+                <div class="event-icon">👑</div>
+                <h3>Trayectoria de Directores</h3>
+                <p class="directores-intro">Desde 1972 hasta el presente, estos líderes han mantenido nuestra institución en funcionamiento:</p>
+                
+                <!-- Mostrar imagen de directores -->
+                <div class="directores-imagen">
+                    <img src="di.jpg" alt="Directores CBTIS 14" 
+                         onclick="ampliarImagen(this.src, 'Directores del CBTIS 14 a través del tiempo')">
+                    <div class="imagen-desc">Legado de liderazgo educativo</div>
+                </div>
+                
+                <div class="directores-timeline">
+                    <!-- Primera columna (1972-1990) -->
+                    <div class="directores-columna">
+                        <div class="director-item">
+                            <span class="director-periodo">1972-1978</span>
+                            <span class="director-nombre">C.P. Faustino Hernández Zurutuza</span>
+                        </div>
+                        <div class="director-item">
+                            <span class="director-periodo">1978-1983</span>
+                            <span class="director-nombre">Lic. Héctor Riera Pérez</span>
+                        </div>
+                        <div class="director-item">
+                            <span class="director-periodo">1983</span>
+                            <span class="director-nombre">Profr. Alberto Chessal Ramírez</span>
+                        </div>
+                        <div class="director-item">
+                            <span class="director-periodo">1983-1985</span>
+                            <span class="director-nombre">Ing. Rodolfo Salazar García</span>
+                        </div>
+                        <div class="director-item">
+                            <span class="director-periodo">1985-1988</span>
+                            <span class="director-nombre">Lic. Bardomiano Mayen Mayen</span>
+                        </div>
+                        <div class="director-item">
+                            <span class="director-periodo">1988-1990</span>
+                            <span class="director-nombre">Q.F.B. J. Jesús Calixto Unzaga</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Segunda columna (1990-2005) -->
+                    <div class="directores-columna">
+                        <div class="director-item">
+                            <span class="director-periodo">1990</span>
+                            <span class="director-nombre">Q.F.B. Ma. Evelia S. Alcaraz Vega</span>
+                        </div>
+                        <div class="director-item">
+                            <span class="director-periodo">1990-1993</span>
+                            <span class="director-nombre">J. Jesús Castañeda Hernández</span>
+                        </div>
+                        <div class="director-item">
+                            <span class="director-periodo">1993-1994</span>
+                            <span class="director-nombre">Profr. Clemente Bautista Portales</span>
+                        </div>
+                        <div class="director-item">
+                            <span class="director-periodo">1994</span>
+                            <span class="director-nombre">Ing. Gregorio San Román Vera</span>
+                        </div>
+                        <div class="director-item">
+                            <span class="director-periodo">1994-1995</span>
+                            <span class="director-nombre">Lic. Pedro Sandoval González</span>
+                        </div>
+                        <div class="director-item">
+                            <span class="director-periodo">1995-1996</span>
+                            <span class="director-nombre">Lic. Laura Carrillo Cervantes</span>
+                        </div>
+                        <div class="director-item">
+                            <span class="director-periodo">1996-1999</span>
+                            <span class="director-nombre">Lic. Ramón Castillo Hernández</span>
+                        </div>
+                        <div class="director-item">
+                            <span class="director-periodo">1999</span>
+                            <span class="director-nombre">Ing. Humberto Montes Díaz</span>
+                        </div>
+                        <div class="director-item">
+                            <span class="director-periodo">1999-2001</span>
+                            <span class="director-nombre">Ing. Jorge Alberto García Hernández</span>
+                        </div>
+                        <div class="director-item">
+                            <span class="director-periodo">2001</span>
+                            <span class="director-nombre">Biol. Flavio M. Montes Mondragón</span>
+                        </div>
+                        <div class="director-item">
+                            <span class="director-periodo">2001-2002</span>
+                            <span class="director-nombre">Lic. Félix Ocampo Martínez</span>
+                        </div>
+                        <div class="director-item">
+                            <span class="director-periodo">2002</span>
+                            <span class="director-nombre">Lic. J. Luis Fabián Morales</span>
+                        </div>
+                        <div class="director-item">
+                            <span class="director-periodo">2002-2004</span>
+                            <span class="director-nombre">Ing. Florencio Morales García</span>
+                        </div>
+                        <div class="director-item">
+                            <span class="director-periodo">2004-2005</span>
+                            <span class="director-nombre">Lic. Enrique Gática García</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Tercera columna (2005-Presente) -->
+                    <div class="directores-columna">
+                        <div class="director-item">
+                            <span class="director-periodo">2005-2007</span>
+                            <span class="director-nombre">Ing. Juan Antonio Acevedo Bello</span>
+                        </div>
+                        <div class="director-item">
+                            <span class="director-periodo">2007-2008</span>
+                            <span class="director-nombre">Lic. Andrés Mendoza Molina</span>
+                        </div>
+                        <div class="director-item">
+                            <span class="director-periodo">2008-2012</span>
+                            <span class="director-nombre">M.A. Francisco Muñiz Espíritu</span>
+                        </div>
+                        <div class="director-item">
+                            <span class="director-periodo">2012-2016</span>
+                            <span class="director-nombre">Ing. César García Hernández</span>
+                        </div>
+                        <div class="director-item">
+                            <span class="director-periodo">2017-2021</span>
+                            <span class="director-nombre">Ing.Arq. Marco Antonio Perea Salas</span>
+                        </div>
+                        <div class="director-item current">
+                            <span class="director-periodo">2021-2025</span>
+                            <span class="director-nombre">Ing. José Carlos Retana Chaparro</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="director-total">
+                    <i class="fas fa-history"></i>
+                    <span>26 directores han guiado nuestro destino durante 50+ años</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- EVOLUCIÓN DE ESPECIALIDADES -->
+        <div class="timeline-event">
+            <div class="event-year">Evolución</div>
+            <div class="event-card">
+                <div class="event-icon">🔄</div>
+                <h3>Evolución de Especialidades</h3>
+                
+                <div class="evolucion-imagenes">
+                    <div class="imagen-comparativa">
+                        <div class="imagen-antigua">
+                            <img src="corte.jpg" alt="Especialidades antiguas" 
+                                 onclick="ampliarImagen(this.src, 'Especialidades tradicionales')">
+                            <div class="imagen-etiqueta">Tradicional</div>
+                        </div>
+                        <div class="flecha-evolucion">→</div>
+                        <div class="imagen-moderna">
+                            <img src="ofer.jpeg" alt="Especialidades modernas" s
+                                 onclick="ampliarImagen(this.src, 'Especialidades modernas')">
+                            <div class="imagen-etiqueta">Moderno</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="evolucion-container">
+                    <!-- ESPECIALIDADES INICIALES -->
+                    <div class="especialidades-era">
+                        <div class="era-header">
+                            <h4><i class="fas fa-history"></i> Primeras Especialidades (1972)</h4>
+                            <div class="era-badge">Bachillerato Económico-Administrativo</div>
+                        </div>
+                        <div class="especialidades-grid">
+                            <div class="especialidad-antigua">
+                                <div class="especialidad-icon">✂️</div>
+                                <div class="especialidad-nombre">Corte y Confección</div>
+                            </div>
+                            <div class="especialidad-antigua">
+                                <div class="especialidad-icon">📝</div>
+                                <div class="especialidad-nombre">Secretariado</div>
+                            </div>
+                            <div class="especialidad-antigua">
+                                <div class="especialidad-icon">📊</div>
+                                <div class="especialidad-nombre">Contabilidad</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- TRANSICIÓN -->
+                    <div class="transicion">
+                        <div class="transicion-linea"></div>
+                        <div class="transicion-texto">→ Con el tiempo llegaron nuevas especialidades →</div>
+                    </div>
+                    
+                    <!-- ESPECIALIDADES POSTERIORES -->
+                    <div class="especialidades-era">
+                        <div class="era-header">
+                            <h4><i class="fas fa-clock"></i> Expansión</h4>
+                            <div class="era-badge">Nuevos Campos de Estudio</div>
+                        </div>
+                        <div class="especialidades-grid">
+                            <div class="especialidad-nueva">
+                                <div class="especialidad-icon">🔧</div>
+                                <div class="especialidad-nombre">Electromecánica</div>
+                            </div>
+                            <div class="especialidad-nueva">
+                                <div class="especialidad-icon">💻</div>
+                                <div class="especialidad-nombre">Programación</div>
+                            </div>
+                            <div class="especialidad-nueva">
+                                <div class="especialidad-icon">👔</div>
+                                <div class="especialidad-nombre">Administración en Recursos Humanos</div>
+                            </div>
+                        </div>
+                        <p class="especialidad-nota">
+                            Estas especialidades han permitido que el CBTIS 14 siga en pie y mejore con el paso de los años.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ACTUALIDAD -->
+        <div class="timeline-event current">
+            <div class="event-year">Presente</div>
+            <div class="event-card">
+                <div class="event-icon">🚀</div>
+                <h3>CBTIS 14 en la Actualidad</h3>
+                
+                <!-- Imagen actual del CBTIS -->
+                <div class="actualidad-imagen-principal">
+                    <img src="2.jpeg" alt="CBTIS 14 Actual" 
+                         onclick="ampliarImagen(this.src, 'CBTIS 14 en la actualidad')">
+                    <div class="imagen-desc">Nuestra institución hoy: innovación y tradición</div>
+                </div>
+                
+                <div class="actualidad-intro">
+                    <p>Hoy contamos con una oferta educativa diversificada que abarca tres grandes áreas:</p>
+                </div>
+                
+                <div class="actualidad-bachilleratos">
+                    <!-- BACHILLERATO ECONÓMICO-ADMINISTRATIVO -->
+                    <div class="bachillerato-card">
+                        <div class="bachillerato-header">
+                            <i class="fas fa-chart-line"></i>
+                            <h4>Económico-Administrativo</h4>
+                        </div>
+                        <div class="bachillerato-especialidades">
+                            <div class="especialidad-actual">
+                                <i class="fas fa-users"></i>
+                                <span>Recursos Humanos</span>
+                            </div>
+                            <div class="especialidad-actual">
+                                <i class="fas fa-globe-americas"></i>
+                                <span>Comercio Internacional y Aduanas</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- BACHILLERATO QUÍMICO-BIOLÓGICO -->
+                    <div class="bachillerato-card">
+                        <div class="bachillerato-header">
+                            <i class="fas fa-flask"></i>
+                            <h4>Químico-Biológico</h4>
+                        </div>
+                        <div class="bachillerato-especialidades">
+                            <div class="especialidad-actual">
+                                <i class="fas fa-utensils"></i>
+                                <span>Producción Industrial de Alimentos</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- BACHILLERATO FÍSICO-MATEMÁTICO -->
+                    <div class="bachillerato-card">
+                        <div class="bachillerato-header">
+                            <i class="fas fa-laptop-code"></i>
+                            <h4>Físico-Matemático</h4>
+                        </div>
+                        <div class="bachillerato-especialidades">
+                            <div class="especialidad-actual">
+                                <i class="fas fa-robot"></i>
+                                <span>Inteligencia Artificial</span>
+                            </div>
+                            <div class="especialidad-actual">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>Ciberseguridad</span>
+                            </div>
+                            <div class="especialidad-actual">
+                                <i class="fas fa-code"></i>
+                                <span>Programación</span>
+                            </div>
+                            <div class="especialidad-actual">
+                                <i class="fas fa-cogs"></i>
+                                <span>Electromecánica</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="actualidad-legado">
+                    <div class="legado-icon">🌟</div>
+                    <div class="legado-texto">
+                        <h4>Legado y Futuro</h4>
+                        <p>En esta institución han habido figuras que hoy en día lideran en puestos grandes del país. Tenemos mentes científicas, con una gran visión económica y con el hambre de crecer y llegar lejos.</p>
+                    </div>
+                </div>
+                
+                
+                
+                <div class="actualidad-estadisticas">
+                    <div class="estadistica">
+                        <div class="estadistica-numero">50+</div>
+                        <div class="estadistica-texto">Años de Historia</div>
+                    </div>
+                    <div class="estadistica">
+                        <div class="estadistica-numero">9+</div>
+                        <div class="estadistica-texto">Especialidades</div>
+                    </div>
+                    <div class="estadistica">
+                        <div class="estadistica-numero">26</div>
+                        <div class="estadistica-texto">Directores</div>
+                    </div>
+                    <div class="estadistica">
+                        <div class="estadistica-numero">3000+</div>
+                        <div class="estadistica-texto">Estudiantes Formados</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- GALERÍA HISTÓRICA COMPLETA -->
+    <div class="galeria-historica-completa">
+        <h3><i class="fas fa-photo-video"></i> Memoria Visual del CBTIS 14</h3>
+        <div class="galeria-completa-grid">
+            <div class="galeria-completa-item" onclick="ampliarImagen('WhatsApp Image 2025-11-30 at 9.50.33 PM.jpeg', 'Fundación 1972')">
+                <img src="WhatsApp Image 2025-11-30 at 9.50.33 PM.jpeg" alt="Fundación">
+                <div class="galeria-completa-info">1972 - Inicio</div>
+            </div>
+            <div class="galeria-completa-item" onclick="ampliarImagen('WhatsApp Image 2025-11-30 at 9.50.32PM.jpeg', 'Crecimiento años 80s')">
+                <img src="WhatsApp Image 2025-11-30 at 9.50.32PM.jpeg" alt="Crecimiento">
+                <div class="galeria-completa-info">1980s - Expansión</div>
+            </div>
+            <div class="galeria-completa-item" onclick="ampliarImagen('1.jpeg', 'Directores históricos')">
+                <img src="1.jpeg" alt="Directores">
+                <div class="galeria-completa-info">Liderazgo</div>
+            </div>
+            <div class="galeria-completa-item" onclick="ampliarImagen('2.jpeg', 'Actualidad')">
+                <img src="2.jpeg" alt="Actualidad">
+                <div class="galeria-completa-info">Presente</div>
+            </div>
+            
+            <div class="galeria-completa-item" onclick="ampliarImagen('cb.png', 'Comunidad')">
+                <img src="cb.png" alt="Comunidad">
+                <div class="galeria-completa-info">Comunidad</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CONCLUSIÓN -->
+    <div class="historia-conclusion">
+        <div class="conclusion-icon">🎓</div>
+        <h3>50 Años Formando Líderes</h3>
+        <p>Desde 1972, el CBTIS 14 ha sido un pilar educativo en Acapulco, transformando vidas y forjando el futuro de miles de estudiantes. Nuestra historia es un testimonio de compromiso, innovación y excelencia educativa.</p>
+        <div class="conclusion-firma">
+            <strong>CBTIS 14 Acapulco</strong>
+            <span>Excelencia Tecnológica desde 1972</span>
+        </div>
+    </div>
+</section>
+
+<!-- MODAL PARA AMPLIAR IMÁGENES -->
+<div id="modalImagen" class="modal-imagen" onclick="cerrarModalImagen()">
+    <span class="cerrar-modal">&times;</span>
+    <img class="modal-imagen-contenido" id="imagenAmpliada">
+    <div id="tituloImagen" class="modal-titulo"></div>
+</div>
+
+    <section id="calendario" class="seccion">
+    <h1 class="oferta-header">Calendario</h1>
+    <iframe 
+        src="calendario dgeti 2025 - 2026.pdf" 
+        width="95%" 
+        height="600px" 
+        style="border: none;">
+        <p>Tu navegador no admite iframes. Puedes descargar el PDF <a href="calendario dgeti 2025 - 2026.pdf">aquí</a>.</p>
+        </iframe>
+    </section>
+
+    <section id="Noticias" class="seccion">
+    <h1 class="oferta-header">Noticias</h1>
+    <div class="swiper swiperNoticias">
+        
+        <div class="swiper-wrapper">
+            
+            <!-- NOTICIA 1 - Festival Académico -->
+            <div class="swiper-slide card">
+                <div class="card-header">
+                    <div class="imagen-noticia">
+                        <img src="fest.png" alt="Estudiantes participando en el Festival Académico CBTis14">
+                    </div>
+                    <h3>El éxito brilla más que nunca: XXV Festival Académico CBTis14 Local</h3>
+                </div>
+                
+                <div class="card-body">
+                    <div class="noticia-texto">
+                        <p class="destacado">🎉 <strong>¡Gran éxito del Festival Académico!</strong> Del 24 al 28 de noviembre, nuestro CBTis14 vibró con talento y conocimiento.</p>
+                        
+                        <div class="info-lateral">
+                            <div class="fecha-badge">
+                                <i class="far fa-calendar"></i> Noviembre 2025
+                            </div>
+                            <div class="participantes-badge">
+                                <i class="fas fa-users"></i> 3er y 5to semestre
+                            </div>
+                        </div>
+                        
+                        <p>El festival académico, evento institucional por excelencia de la DGETI, demostró las habilidades, conocimientos y aptitudes de nuestros brillantes estudiantes.</p>
+                        
+                        <h4>🌟 Disciplinas participantes:</h4>
+                        <div class="disciplinas-grid">
+                            <span class="disciplina">🧮 Pensamiento Matemático</span>
+                            <span class="disciplina">🔬 Ciencias Naturales</span>
+                            <span class="disciplina">💻 Cultura Digital</span>
+                            <span class="disciplina">📚 Lengua y Comunicación</span>
+                            <span class="disciplina">🌐 Inglés</span>
+                            <span class="disciplina">📜 Conciencia Histórica</span>
+                            <span class="disciplina">🎨 Humanidades</span>
+                        </div>
+                        
+                        <div class="testimonio">
+                            <div class="quote-icon">"</div>
+                            <p><em>"El CBTis14 me inspiró académicamente a cumplir mis metas y a capacitarme, me dio confianza en mí mismo"</em></p>
+                            <p class="testimonio-autor">— Ángel Enrique Carranza Pineda, Ganador en Pensamiento Matemático</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card-footer">
+                    <p class="autor-noticia">
+                        <i class="fas fa-user-edit"></i> <strong>Autor:</strong> Ana Laura
+                        <span class="fecha-publicacion"><i class="far fa-clock"></i> 28/11/25</span>
+                    </p>
+                </div>
+            </div>
+            
+            <!-- NOTICIA 2 - Vacaciones -->
+            <div class="swiper-slide card">
+                <div class="card-header">
+                    <div class="imagen-noticia">
+                        <img src="vac.jpg" alt="Calendario escolar y decoración navideña en CBTis14">
+                    </div>
+                    <h3>¡Se acercan las vacaciones! 🎄✨</h3>
+                </div>
+                
+                <div class="card-body">
+                    <div class="noticia-texto">
+                        <div class="anuncio-importante">
+                            <div class="icono-anuncio">🎁</div>
+                            <p><strong>¡Atención comunidad estudiantil!</strong> El 22 de noviembre marca el inicio oficial del merecido descanso.</p>
+                        </div>
+                        
+                        <p>Ya se respira ese ambiente navideño en los pasillos... ¿será el aroma a ponche, los adornos brillantes o simplemente las ganas de un merecido descanso?</p>
+                        
+                        <div class="consejos-vacaciones">
+                            <h4>🎯 Modo vacaciones activado:</h4>
+                            <div class="consejo">
+                                <i class="fas fa-bed"></i>
+                                <span>Dormir como deporte olímpico</span>
+                            </div>
+                            <div class="consejo">
+                                <i class="fas fa-utensils"></i>
+                                <span>Comer sin horarios establecidos</span>
+                            </div>
+                            <div class="consejo">
+                                <i class="fas fa-book"></i>
+                                <span>Ignorar la mochila temporalmente</span>
+                            </div>
+                            <div class="consejo">
+                                <i class="fas fa-gamepad"></i>
+                                <span>Disfrutar del tiempo libre</span>
+                            </div>
+                        </div>
+                        
+                        <div class="recordatorio">
+                            <i class="fas fa-exclamation-circle"></i>
+                            <p>El descanso es breve pero intenso. ¡Aprovecha cada momento! Come rico, duerme bien y recarga energías.</p>
+                        </div>
+                        
+                        <p class="despedida">No olviden que su CBTis14 los esperará con los brazos abiertos en el regreso, listos para continuar este increíble viaje educativo. ¡Felices fiestas! 🎅📚</p>
+                    </div>
+                </div>
+                
+                <div class="card-footer">
+                    <p class="autor-noticia">
+                        <i class="fas fa-user-edit"></i> <strong>Autor:</strong> Paulino Jessica
+                        <span class="fecha-publicacion"><i class="far fa-clock"></i> 29/11/25</span>
+                    </p>
+                </div>
+            </div>
+            
+            <!-- NOTICIA 3 - Poda de flora -->
+            <div class="swiper-slide card">
+                <div class="card-header">
+                    <div class="imagen-noticia">
+                        <img src="lim.jpeg" alt="Mantenimiento de áreas verdes en CBTis14">
+                    </div>
+                    <h3>Poda de flora para prevenir fauna nociva 🌿🛡️</h3>
+                </div>
+                
+                <div class="card-body">
+                    <div class="noticia-texto">
+                        <div class="alerta-importante">
+                            <i class="fas fa-shield-alt"></i>
+                            <h4>Medida preventiva para la seguridad escolar</h4>
+                        </div>
+                        
+                        <p>Priorizando la salud de nuestra comunidad, iniciamos una jornada especial de poda y limpieza en todas las áreas verdes del plantel.</p>
+                        
+                        <div class="objetivo-contenedor">
+                            <h4>🎯 Objetivo principal:</h4>
+                            <p>Eliminar posibles refugios de fauna que representa riesgo para la salud:</p>
+                        </div>
+                        
+                        <div class="fauna-riesgo">
+                            <div class="animal-riesgo">
+                                <i class="fas fa-bug"></i>
+                                <span>Alacranes</span>
+                            </div>
+                            <div class="animal-riesgo">
+                                <i class="fas fa-strikethrough"></i>
+                                <span>Víboras</span>
+                            </div>
+                            <div class="animal-riesgo">
+                                <i class="fas fa-spider"></i>
+                                <span>Arañas</span>
+                            </div>
+                            <div class="animal-riesgo">
+                                <i class="fas fa-mosquito"></i>
+                                <span>Mosquitos (dengue)</span>
+                            </div>
+                        </div>
+                        
+                        <div class="beneficios">
+                            <h4>✅ Beneficios del programa:</h4>
+                            <ul>
+                                <li><strong>Reducción de plagas:</strong> Menor presencia de insectos y animales peligrosos</li>
+                                <li><strong>Ambiente más seguro:</strong> Espacios limpios para estudiar y convivir</li>
+                                <li><strong>Prevención de enfermedades:</strong> Control de vectores como mosquitos</li>
+                                <li><strong>Mejor estética:</strong> Áreas verdes más bonitas y cuidadas</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="compromiso">
+                            <i class="fas fa-handshake"></i>
+                            <p>Esta iniciativa refleja nuestro compromiso con el bienestar integral de estudiantes, docentes y personal administrativo.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card-footer">
+                    <p class="autor-noticia">
+                        <i class="fas fa-user-edit"></i> <strong>Autor:</strong> Kelly Cortes
+                        <span class="fecha-publicacion"><i class="far fa-clock"></i> 29/11/25</span>
+                    </p>
+                </div>
+            </div>
+
+        </div>
+        
+        <div class="swiper-pagination swiper-pagination-noticias"></div>
+    </div>
+</section>
+
+    <section id="Oferta Educativa" class="seccion">
+        <h1 class="oferta-header">Oferta Educativa</h1>
+
+    <div class="especialidad-card">
+        <div class="especialidad-info">
+            <h3>Técnico en Administración de Recursos Humanos</h3>
+            <p>En esta especialidad aprenderás sobre como crear planificar y administra una empresa, las principales cosas que veras será la simulaciones de empresas, registro de libros y mucho mas, La organización de una empresa es lo fundamental para que esta funcione. Con los maestros como Andrés Barrios, Francisca Reyes Salazar y Santiago Vázquez Prestegui, entenderás y aprenderás a realizar estos trabajos a la excelencia</p>
+            <p>carreras a aspirar:</p>
+            <ul class="lista-carreras">
+                <li>Licenciado en contaduría</li>
+                <li>Licenciado en comunicación</li>
+                <li>Licenciado en administración</li>
+            </ul>
+        </div>
+        <div class="especialidad-imagenes">
+            <img src="tarh1.jpg" alt="Recursos Humanos" ondblclick="openLightbox(this.src)">
+        </div>
+    </div>
+    
+    <div class="especialidad-card invertido"> 
+        <div class="especialidad-info">
+            <h3>Técnico en Producción Industrial de Alimentos</h3>
+            <p>En esta especialidad la elaboración y la creación marcar la diferencia, aprenderás a elavorar productos de soya, a elaborar quesos y productos lacteos también aprenderás a crear y organizar negocios de producción de alimentos esta especialidad es una de las principales ramas de la biología y la medicina esto lo aprenderás con las excelentes maestras Yara Esther Sucre Méndez, Susana Leonor Ariza Mota e Itzel Uribe Arizmendi</p>
+            <p>carreras a aspirar:</p>
+            <ul class="lista-carreras">
+                <li>Medicina</li>
+                <li>Odontología</li>
+                <li>Ingeniero en bioquímica</li>
+            </ul>
+        </div>
+        <div class="especialidad-imagenes multiples-img">
+            <img src="tpial1.jpg" alt="TPIAL 1" ondblclick="openLightbox(this.src)">
+            <img src="tpial2.jpg" alt="TPIAL 2" ondblclick="openLightbox(this.src)">
+            <img src="tpial3.jpg" alt="TPIAL 3" ondblclick="openLightbox(this.src)">
+            <img src="tpial4.jpg" alt="TPIAL 4" ondblclick="openLightbox(this.src)">
+            <img src="tpial5.jpg" alt="TPIAL 5" ondblclick="openLightbox(this.src)">
+        </div>
+    </div>
+    
+    <div class="especialidad-card">
+        <div class="especialidad-info">
+            <h3>Técnico en Electromecánica</h3>
+            <p>En esta especialidad, las máquinas y el ingenio son las principales fuentes para que puedas aprender la realización de instalaciones eléctricas, fabricación de piezas de manufactura he industriales en tornos cnc y fresadoras cnc , este plantel es de los pocos que cuentan con dichas maquinas siempre estarás acompañado por maestros expertos como Rogelio Ríos Gallardo, Pablo Benito Rosete Alemán, César García Hernández, Marco Antonio Soliz Solea e Irving J Castilla Águila.</p>
+            <p>carreras a aspirar:</p>
+            <ul class="lista-carreras">
+                <li>Ingeniero civil</li>
+                <li>Ingeniero en electromecánica</li>
+                <li>Ingeniero en mecánica automotriz</li>
+            </ul>
+        </div>
+        <div class="especialidad-imagenes multiples-img">
+            <img src="tecm1.jpg" alt="TECM 1" ondblclick="openLightbox(this.src)">
+            <img src="tecm3.jpg" alt="TECM 3" ondblclick="openLightbox(this.src)">
+            <img src="tecm4.jpg" alt="TECM 4" ondblclick="openLightbox(this.src)">
+            <img src="tecm5.jpg" alt="TECM 5" ondblclick="openLightbox(this.src)">
+        </div>
+    </div>
+
+    <p style="max-width: 900px; margin: 50px auto 30px auto; text-align: center; font-style: italic; color: #5C1A1A;">
+        Para las siguientes especialidades en el ámbito de informática, contamos con los Ingenieros: Enrique Rojas Nandy, Leticia Flores García, Mario Verdiguel Vélez, Israel Santana Olivares, Hugo García Ramírez y Lorena Morales Muñiz
+    </p>
+
+    <div class="especialidad-card invertido">
+        <div class="especialidad-info">
+            <h3>Técnico en Programación</h3>
+            <p>En esta especialidad aprenderás a crear, diseñar y planificar códigos, también aprenderás el lenguaje de Java, utilizaras aplicaciones como BlueJava, NetBeans, Visual Estudio Code con la ultima mencionada aprenderás a crear paginas web las cuales pueden llegar a escalar muy alto y convertirse en un proyecto a futuro con las enseñanzas que nos proporcionas los maestros</p>
+            <p>carreras a aspirar:</p>
+            <ul class="lista-carreras">
+                <li>Ingeniero en sistemas computacionales</li>
+                <li>Técnico en desarrollo de software</li>
+                <li>Ingeniero en inteligencia artificial</li>
+            </ul>
+        </div>
+        <div class="especialidad-imagenes dos-img">
+            <img src="prog1.jpg" alt="Programación 1" ondblclick="openLightbox(this.src)">
+            <img src="prog2.jpg" alt="Programación 2" ondblclick="openLightbox(this.src)">
+        </div>
+    </div>
+
+    <div class="especialidad-card">
+        <div class="especialidad-info">
+            <h3>Técnico en Ciberseguridad</h3>
+            <p>En esta especialidad aprenderás a como proteger los sistemas, las redes y los datos de los usuarios, aprenderás a diseñar estrategias, gestionar riesgos, implementar controles de seguridad también aprenderás sobre informática, sistemas operativos y redes también a responder a incidentes de seguridad todo esto  con la ayuda de los maestros Lorena Morales Muñiz y Cesar García García.</p>
+            <p>carreras a aspirar:</p>
+            <ul class="lista-carreras">
+                <li>Ingeniero en Ciber Seguridad</li>
+                <li>Licenciado en tecnologías de la información</li>
+                <li>Técnico en informatica</li>
+            </ul>
+        </div>
+        <div class="especialidad-imagenes dos-img">
+            <img src="cbs1.jpg" alt="Ciberseguridad 1" ondblclick="openLightbox(this.src)">
+            <img src="cbs2.jpg" alt="Ciberseguridad 2" ondblclick="openLightbox(this.src)">
+        </div>
+    </div>
+    
+    <div class="especialidad-card invertido">
+        <div class="especialidad-info">
+            <h3>Técnico en Inteligencia Artificial</h3>
+            <p>En esta especialidad aprenderás a desarrollar sistemas capaces de realizara tareas que normalmente requieren inteligencia humana,  como aprender recordar, razonar y tomar decisiones autónomas aprenderás a diseñar e implementar soluciones de la IA esta especialidad combina muchas áreas entre ellas: matemáticas, la  de  estadísticas y la de comunicación, para crear soluciones tecnológicas innovadoras </p>
+            <p>carreras a aspirar:</p>
+            <ul class="lista-carreras">
+                <li>Licenciatura en Humanidades Digitales e Inteligencia Artificial</li>
+                <li>Ingeniería en Inteligencia Artificial y Ciencia de Datos.</li>
+                <li>Licenciatura en Inteligencia Artificial</li>
+            </ul>
+        </div>
+        <div class="especialidad-imagenes dos-img">
+            <img src="tia1.jpg" alt="IA 1" ondblclick="openLightbox(this.src)">
+            <img src="tia2.jpg" alt="IA 2" ondblclick="openLightbox(this.src)">
+        </div>
+    </div>
+
+    <div class="especialidad-card">
+        <div class="especialidad-info">
+            <h3>Comercio Internacional y Aduanas</h3>
+            <p>En esta especialidad aprenderás sobre la gestión de operaciones de importancia y exportación , abarcando la clasificación de mercancías, aplicación de normativas legales y arancelarias, y la logística para asegurar el movimiento fluido de productos a través de fronteras también aprenderás a diseñar estrategias comerciales todo esto con la ayuda de los maestros y uno de estos es Santiago Vázquez Prestegui </p>
+            <p>carreras a aspirar:</p>
+            <ul class="lista-carreras">
+                <li>Lic. Comunicaciones</li>
+                <li>Lic. Mercadotecnia</li>
+                <li>Lic. Ciencias Políticas</li>
+            </ul>
+        </div>
+        <div class="especialidad-imagenes">
+            <img src="cia.jpg" alt="Comercio Internacional y Aduanas" ondblclick="openLightbox(this.src)">
+        </div>
+    </div>
+    </section>
+
+    <div id="lightbox" class="lightbox" ondblclick="closeLightbox()">
+    <span class="close-btn" onclick="closeLightbox()">&times;</span>
+    <img class="lightbox-content" id="lightbox-img">
+</div>
+</section>
+
+    <section id="nuestra" class="seccion">
+    <h2>Conoce nuestra escuela</h2>
+    
+    <div class="nuestra-contenedor">
+        
+        <div class="video-columna">
+            <video width="100%" height="500" controls poster="miniatura.jpg" style="border-radius: 15px;">
+                <source src="lv_0_20251202092754.mp4" type="video/mp4">
+                <source src="lv_0_20251202092754.webm" type="video/webm">
+                <p>Tu navegador no soporta los formatos de video.</p>
+            </video>
+        </div>
+        
+        <div class="info-columna">
+            <h3 class="slogan">Más de 50 años formando líderes.</h3>
+            
+            <p class="descripcion">
+                Bienvenido al CBTis 14, un espacio donde la excelencia académica se fusiona con la innovación técnica. Nuestro video te ofrece un recorrido exclusivo por nuestras aulas y Talleres. Descubre la trayectoria que nos respalda y el ambiente ideal para tu desarrollo profesional.
+            </p>
+            
+            <div class="cita-autor">
+                <p>"La educación es el arma más poderosa que puedes usar para cambiar el mundo."</p>
+                <span>- Nelson Mandela (Cita inspiradora relacionada a la visión)</span>
+            </div>
+
+            <a href="#contacto" class="boton-principal-nuestra">
+                Agenda Tu Visita Guiada
+            </a>
+            
+        </div>
+        
+    </div>
+</section>
+    
+<footer id="footerPrincipal">
+    <div class="footer-content-wrapper">
+        
+        <div class="footer-top-section">
+            
+            <div class="footer-info">
+                <h3>CBTis 14 | Acapulco</h3>
+                <p>Centro de Bachillerato Tecnológico industrial y de servicios No. 14</p>
+                <p>"Amelia Robles Ávila"</p>
+                <p>Carretera Federal Acapulco Zihuatanejo Km. 6.5, Col. Balcones al mar, Acapulco de Juárez, C.P. 39430, GUERRERO</p>
+                <p>Tel: 7444602724 | Correo: cbtis014.dir@dgeti.sems.gob.mx</p>
+            </div>
+
+            <div class="footer-social-section">
+                <h4>Síguenos</h4>
+                <div class="social-networks"> 
+                    <a href="https://www.facebook.com/share/1AfefUnrc3/" class="facebook" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/cbtis_14?igsh=MWdrOXJ4YXE2bDZmdw==" class="instagram" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.tiktok.com/@cbtis14oficial?_r=1&_t=ZS-91oKzQSQF7f" class="tiktok" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-developers-row">
+            <h4>Desarrolladores del sitio</h4>
+            <div class="developers-list-container">
+                <div class="developers-principal">
+                    <h5>Principales</h5>
+                    <ul>
+                        <li>Jiménez Ríos Anwar Jahaziel</li>
+                        <li>Artiaga Marin Jeshua</li>
+                    </ul>
+                </div>
+                
+                <div class="developers-team">
+                    <h5>Equipo de Desarrollo</h5>
+                    <ul>
+                        <li>Alejo Q. ElimelecㅤㅤㅤㅤApatiga G. Jessica</li>
+                        <li>Cortes T. Kely D.ㅤㅤㅤㅤCrispin H. Elias</li>
+                        <li>Eligio D. EzequielㅤㅤㅤㅤGaleana V. Nahima</li>
+                        <li>Hernandez Z. SofiaㅤㅤㅤㅤMaldonado B. Angel</li>
+                        <li>Martinez V. AdamarisㅤㅤㅤPaulino L. Jessica</li>
+                        <li>Pineda C. Angel E.ㅤㅤㅤㅤRayon S. Alexa</li>
+                        <li>Sandoval M. AnaㅤㅤㅤㅤㅤㅤSantiago C. Juan P.</li>
+                        <li>Vega P. ChristhoperㅤㅤㅤㅤZarza H. Luis A.</li>                       
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <p class="copyright">&copy; 2025 CBTis 14. Todos los derechos reservados.</p>
+
+    </div>
+</footer>
+
+
+
+
+<div id="modalValoracion" class="modal">
+    <div class="modal-contenido">
+        <span class="cerrar">&times;</span>
+        <h2>Valoración de docente</h2>
+        <input type="text" id="searchBox" placeholder="Buscar maestro...">
+
+        <button id="btnBuscar" onclick="buscarMaestro()">Buscar</button>
+
+
+        <button id="btnEnviar" onclick="enviarValoraciones()">Enviar valoraciones</button>
+
+        <button id="btnBorrar" onclick="borrarTodo()">Borrar todas las valoraciones</button>
+        <p id="mensajeError"></p>
+        <p id="mensajeFinal"></p>
+
+        <br><br>
+
+        <div id="listaMaestros"></div>
+
+        
+    </div>
+</div>
+
+
+<div id="modalQuejas" class="modal">
+    <div class="modal-contenido">
+        <span class="cerrar">&times;</span>
+        <h2>Comentarios o quejas</h2>
+        <p class="instruccion-modal">
+            Envíanos tus comentarios, sugerencias o reportes. ¡Tu opinión nos ayuda a mejorar!
+        </p>
+        <div class="contacto-email-container">
+            <i class="fas fa-envelope gmail-icon"></i>  
+            <a href="mailto:comenta.cbtis.14@gmail.com?subject=Queja%20o%20Comentario%20CBTis14">
+                comenta.cbtis.14@gmail.com
+            </a>
+        </div>
+        <p class="nota-adicional">
+            *Este buzón es monitoreado por el área de Dirección.
+        </p>
+
+    </div>
+</div>
+
+<div id="modalOpinion" class="modal">
+    <div class="modal-contenido" id="contenido-opinion">
+    <span class="cerrar">&times;</span>
+    <h2>¿Que Piensas?</h2>
+    <p class="instruccion-modal">cuentanos cual es tu opinion</p>
+     
+    <p>foro de WhatsApp</p>
+
+    <div class="contacto-whatsapp-container">
+        <i class="fab fa-whatsapp"></i>  
+        <a href="https://chat.whatsapp.com/JTorJR8zMfsAYqYZdJpb7V">
+            https://chat.whatsapp.com/JTorJR8zMfsAYqYZdJpb7V
+        </a>
+        </div>
+       <br>
+        <img src="Foro de WhatsApp.png" alt="Foro de whatsapp" style="width: 235px; height: 390px; border-radius: 15px; position: relative; left: 200px;" >
+    </div>
+</div>
+
+<!-- NUEVO MODAL PARA SELECCIONAR OPCIÓN DE ACCESO -->
+<div id="modalAcceso" class="modal">
+    <div class="modal-contenido">
+        <span class="cerrar">&times;</span>
+        <h2>¿A qué deseas acceder?</h2>
+        
+        <div class="opciones-acceso">
+            <button class="btn-acceso" onclick="seleccionarOpcion('reseñas')">
+                <i class="fas fa-star"></i>
+                Ver todas las reseñas
+            </button>
+            
+         <!--   <button class="btn-acceso" onclick="seleccionarOpcion('calendario')">
+                <i class="fas fa-calendar-alt"></i>
+                Acceder a calendarios
+            </button> -->
+
+            <button class="btn-acceso"onclick="seleccionarOpcion('noticias')">
+                <i class="fas fa-newspaper"></i>
+                    Gestionar Noticias
+            </button>
+        </div> 
+        
+        <!-- Contenedor para el formulario de contraseña -->
+        <div id="formularioContrasena" style="display: none; margin-top: 20px;">
+            <h3>Ingresar contraseña</h3>
+            <input type="password" id="passwordAcceso" placeholder="Contraseña">
+            <button onclick="verificarContrasena()">Verificar</button>
+            <p id="mensajeErrorAcceso" style="color: red; margin-top: 10px;"></p>
+        </div>
+    </div>
+</div>
+
+<script>
+// ===== VARIABLES GLOBALES PARA EL SISTEMA DE ACCESO =====
+let opcionSeleccionada = '';
+const CONTRASEÑA_RESENAS = "1234";  // Contraseña para ver reseñas 
+const CONTRASEÑA_CALENDARIO = "12345";  // Contraseña para calendario 
+const CONTRASEÑA_NOTICIAS = "cb14"; //Contraseña para noticias
+
+// ===== FUNCIONES PARA EL SISTEMA DE ACCESO =====
+
+// 1. Mostrar modal de opciones al hacer clic en "Iniciar sesión"
+document.getElementById('loginPanelBtn').onclick = function() {
+    document.getElementById('modalAcceso').style.display = 'flex';
+    // Resetear estado
+    opcionSeleccionada = '';
+    document.getElementById('formularioContrasena').style.display = 'none';
+    document.getElementById('mensajeErrorAcceso').textContent = '';
+    document.getElementById('passwordAcceso').value = '';
+};
+
+// 2. Seleccionar opción (reseñas o calendario)
+function seleccionarOpcion(opcion) {
+    opcionSeleccionada = opcion;
+    document.getElementById('formularioContrasena').style.display = 'block';
+    document.getElementById('mensajeErrorAcceso').textContent = '';
+    
+    // Cambiar el placeholder según la opción
+    const inputPass = document.getElementById('passwordAcceso');
+    if (opcion === 'reseñas') {
+        inputPass.placeholder = "Contraseña para ver reseñas(1234)";
+    } else if(opcion === 'calendario'){
+        inputPass.placeholder = "Contraseña para modificar calendario(12345)";
+    } else if(opcion === 'noticias'){
+        inputPass.placeholder = "Contraseña para gestionar noticias(cb14)";
+    }
+}
+
+// 3. Verificar contraseña
+function verificarContrasena() {
+    const password = document.getElementById('passwordAcceso').value;
+    const mensajeError = document.getElementById('mensajeErrorAcceso');
+    
+    if (!opcionSeleccionada) {
+        mensajeError.textContent = "Primero selecciona una opción";
+        return;
+    }
+    
+    if (!password) {
+        mensajeError.textContent = "Ingresa la contraseña";
+        return;
+    }
+    
+    // Verificar según la opción seleccionada
+    if (opcionSeleccionada === 'reseñas') {
+        if (password === CONTRASEÑA_RESENAS) {
+            // Cerrar modal y abrir el de valoraciones
+            document.getElementById('modalAcceso').style.display = 'none';
+            // Mostrar el modal de valoraciones con la función de ver todas
+            mostrarValoraciones();
+        } else {
+            mensajeError.textContent = "Contraseña incorrecta para reseñas";
+        }
+    } else if (opcionSeleccionada === 'calendario') {
+        if (password === CONTRASEÑA_CALENDARIO) {
+            // Cerrar modal
+            document.getElementById('modalAcceso').style.display = 'none';
+            
+            // Redirigir a la sección de calendario
+            document.getElementById('calendario').scrollIntoView({ behavior: 'smooth' });
+            
+            // Mostrar el login del calendario y la barra de administrador
+            setTimeout(function() {
+                // Mostrar la barra de administrador del calendario
+                sessionStorage.setItem("admin", "true");
+                
+                // Actualizar la UI del calendario
+                if (typeof mostrarAdmin === 'function') {
+                    mostrarAdmin();
+                }
+                
+                // Mostrar mensaje de éxito
+                alert("¡Acceso concedido! Ahora puedes modificar el calendario.");
+            }, 500);
+        } else {
+            mensajeError.textContent = "Contraseña incorrecta para calendario";
+        }
+    }else if(opcionSeleccionada === 'noticias'){
+        if(password === CONTRASEÑA_NOTICIAS){
+            document.getElementById('modalAcceso').style.display = 'none';
+
+            document.getElementById('Noticias').scrollIntoView({behavior: 'smooth'});
+
+            setTimeout(function() {
+                mostrarEditorNoticias();
+            },500);
+        }else{
+            mensajeError.textContent = "Contraseña incorrecta para noticias";
+        }       
+        }
+    }   
+
+   // 4. Función para mostrar el editor de noticias
+function mostrarEditorNoticias() {
+    // Crear el modal de edición de noticias
+    const modalHTML = `
+    <div id="modalEditorNoticias" class="modal">
+        <div class="modal-contenido" style="max-width: 900px; max-height: 90vh;">
+            <span class="cerrar" onclick="cerrarEditorNoticias()">&times;</span>
+            <h2>📰 Editor de Noticias</h2>
+            <p class="instruccion-modal">Selecciona una noticia para editar:</p>
+            
+            <div class="selector-noticias">
+                <button class="btn-noticia" onclick="editarNoticia(1)">Noticia 1 - Festival Académico</button>
+                <button class="btn-noticia" onclick="editarNoticia(2)">Noticia 2 - Vacaciones</button>
+                <button class="btn-noticia" onclick="editarNoticia(3)">Noticia 3 - Poda de flora</button>
+            </div>
+            
+            <div id="editorContenido" style="display: none; margin-top: 20px;">
+                <h3 id="tituloEditor">Editando: Noticia 1</h3>
+                
+                <div class="form-group">
+                    <label>Título:</label>
+                    <input type="text" id="tituloNoticia" class="form-input" style="width: 100%; padding: 10px;">
+                </div>
+                
+                <div class="form-group">
+                    <label>Contenido:</label>
+                    <textarea id="contenidoNoticia" class="form-textarea" rows="10" style="width: 100%; padding: 10px;" placeholder="Escribe aquí el contenido de la noticia. Usa • para listas."></textarea>
+                    <small style="color: #666;">• Para hacer listas, empieza las líneas con "• "</small>
+                </div>
+                
+                <div class="form-group">
+                    <label>Autor:</label>
+                    <input type="text" id="autorNoticia" class="form-input" style="width: 100%; padding: 10px;">
+                </div>
+                
+                <div class="form-group">
+                    <label>URL de la imagen:</label>
+                    <input type="text" id="imagenNoticia" class="form-input" style="width: 100%; padding: 10px;" placeholder="ej: festival-academico.jpg">
+                    <small style="color: #666;">La imagen debe estar en la misma carpeta que tu página web</small>
+                </div>
+                
+                <div class="botones-edicion">
+                    <button onclick="guardarNoticia()" class="btn-guardar">💾 Guardar Cambios</button>
+                    <button onclick="previsualizarNoticia()" class="btn-preview">👁️ Previsualizar</button>
+                    <button onclick="resetearNoticia()" class="btn-resetear">↺ Restaurar Original</button>
+                    <button onclick="cerrarEditor()" class="btn-cancelar">❌ Cancelar</button>
+                </div>
+                
+                <div id="previewNoticia" style="margin-top: 20px; display: none;">
+                    <h4>Vista previa:</h4>
+                    <div id="previewContenido" style="background: #f9f9f9; padding: 15px; border-radius: 10px; max-height: 300px; overflow-y: auto;"></div>
+                </div>
+            </div>
+            
+            <div class="nota-admin" style="margin-top: 25px;">
+                <p><strong>⚠️ Importante:</strong> Los cambios se guardan automáticamente en tu navegador.</p>
+                <p><strong>💾 Datos guardados:</strong> Se mantendrán incluso al recargar la página.</p>
+                <p><strong>🗑️ Para eliminar:</strong> Usa "Restaurar Original" o borra datos del navegador.</p>
+            </div>
+        </div>
+    </div>
+    `;
+    
+    // Agregar el modal al body si no existe
+    if (!document.getElementById('modalEditorNoticias')) {
+        document.body.insertAdjacentHTML('beforeend', modalHTML);
+    }
+    
+    // Mostrar el modal
+    document.getElementById('modalEditorNoticias').style.display = 'flex';
+}
+// 5. Función para cargar datos de noticias
+function cargarDatosNoticias() {
+    // Aquí puedes cargar datos desde localStorage o dejar vacío para editar manualmente
+    console.log("Editor de noticias listo");
+}
+
+// 6. Función para editar una noticia específica (CON LOCALSTORAGE)
+function editarNoticia(numero) {
+    // Primero intentar cargar datos guardados
+    const noticiasGuardadas = JSON.parse(localStorage.getItem('noticiasCBTIS14')) || {};
+    const noticiaGuardada = noticiasGuardadas[numero];
+    
+    const noticiaActual = document.querySelectorAll('.swiper-slide.card')[numero - 1];
+    
+    // Usar datos guardados o los actuales
+    let titulo, contenido, autor, nombreImagen;
+    
+    if (noticiaGuardada) {
+        // Usar datos guardados
+        titulo = noticiaGuardada.titulo;
+        contenido = noticiaGuardada.contenido;
+        autor = noticiaGuardada.autor;
+        nombreImagen = noticiaGuardada.imagen;
+    } else {
+        // Usar datos actuales del HTML
+        titulo = noticiaActual.querySelector('h3').textContent;
+        const contenidoElementos = noticiaActual.querySelectorAll('.noticia-texto p, .noticia-texto ul');
+        contenido = '';
+        
+        contenidoElementos.forEach(elemento => {
+            if (elemento.tagName === 'P') {
+                contenido += elemento.textContent + '\n\n';
+            } else if (elemento.tagName === 'UL') {
+                elemento.querySelectorAll('li').forEach(li => {
+                    contenido += '• ' + li.textContent + '\n';
+                });
+                contenido += '\n';
+            }
+        });
+        
+        autor = noticiaActual.querySelector('.autor-noticia').textContent.replace('Autor:', '').trim();
+        const imagenSrc = noticiaActual.querySelector('.imagen-noticia img').src;
+        nombreImagen = imagenSrc.split('/').pop();
+    }
+    
+    // Rellenar formulario
+    document.getElementById('tituloNoticia').value = titulo;
+    document.getElementById('contenidoNoticia').value = contenido.trim();
+    document.getElementById('autorNoticia').value = autor;
+    document.getElementById('imagenNoticia').value = nombreImagen;
+    
+    // Guardar número de noticia actual
+    document.getElementById('tituloEditor').dataset.noticiaId = numero;
+    document.getElementById('tituloEditor').textContent = `Editando: Noticia ${numero}`;
+    
+    // Mostrar editor
+    document.getElementById('editorContenido').style.display = 'block';
+    document.querySelector('.selector-noticias').style.display = 'none';
+}
+// 7. Función para guardar los cambios (CON LOCALSTORAGE)
+function guardarNoticia() {
+    const numeroNoticia = document.getElementById('tituloEditor').dataset.noticiaId;
+    const titulo = document.getElementById('tituloNoticia').value;
+    const contenido = document.getElementById('contenidoNoticia').value;
+    const autor = document.getElementById('autorNoticia').value;
+    const imagen = document.getElementById('imagenNoticia').value;
+    
+    if (!titulo || !contenido || !autor || !imagen) {
+        alert("Por favor, completa todos los campos");
+        return;
+    }
+    
+    // Guardar en localStorage
+    const noticiasGuardadas = JSON.parse(localStorage.getItem('noticiasCBTIS14')) || {};
+    
+    noticiasGuardadas[numeroNoticia] = {
+        titulo: titulo,
+        contenido: contenido,
+        autor: autor,
+        imagen: imagen,
+        fechaActualizacion: new Date().toLocaleString()
+    };
+    
+    localStorage.setItem('noticiasCBTIS14', JSON.stringify(noticiasGuardadas));
+    
+    // Actualizar la página automáticamente
+    actualizarNoticiaEnPagina(numeroNoticia, titulo, contenido, autor, imagen);
+    
+    alert(`✅ Noticia ${numeroNoticia} actualizada y guardada correctamente.\n\nLos cambios son visibles inmediatamente.`);
+    
+    // Cerrar editor
+    cerrarEditor();
+}
+
+// 8. Función para previsualizar
+function previsualizarNoticia() {
+    const titulo = document.getElementById('tituloNoticia').value;
+    const contenido = document.getElementById('contenidoNoticia').value;
+    const autor = document.getElementById('autorNoticia').value;
+    
+    const previewHTML = `
+        <h3 style="color: #5a1a1a;">${titulo}</h3>
+        <div style="white-space: pre-line; margin: 15px 0;">${contenido}</div>
+        <p style="color: #666; font-style: italic;">Autor: ${autor}</p>
+    `;
+    
+    document.getElementById('previewContenido').innerHTML = previewHTML;
+    document.getElementById('previewNoticia').style.display = 'block';
+}
+
+// 9. Función para cerrar editor
+function cerrarEditor() {
+    document.getElementById('editorContenido').style.display = 'none';
+    document.querySelector('.selector-noticias').style.display = 'block';
+    document.getElementById('previewNoticia').style.display = 'none';
+}
+
+// 10. Función para cerrar modal completo
+function cerrarEditorNoticias() {
+    document.getElementById('modalEditorNoticias').style.display = 'none';
+}
+    
+    // 11. Función para actualizar la noticia en la página
+function actualizarNoticiaEnPagina(numero, titulo, contenido, autor, imagen) {
+    const noticiaElement = document.querySelectorAll('.swiper-slide.card')[numero - 1];
+    
+    if (!noticiaElement) return;
+    
+    // Actualizar título
+    const tituloElement = noticiaElement.querySelector('h3');
+    if (tituloElement) tituloElement.textContent = titulo;
+    
+    // Actualizar contenido (conversión de texto plano a HTML)
+    const noticiaTextoElement = noticiaElement.querySelector('.noticia-texto');
+    if (noticiaTextoElement) {
+        // Convertir el texto con saltos de línea a HTML
+        let contenidoHTML = '';
+        const lineas = contenido.split('\n');
+        
+        lineas.forEach(linea => {
+            linea = linea.trim();
+            if (linea) {
+                if (linea.startsWith('•')) {
+                    // Es un elemento de lista
+                    if (!contenidoHTML.includes('<ul>')) {
+                        contenidoHTML += '<ul>';
+                    }
+                    contenidoHTML += `<li>${linea.substring(1).trim()}</li>`;
+                } else {
+                    // Cerrar lista si existía
+                    if (contenidoHTML.includes('<ul>') && !contenidoHTML.includes('</ul>')) {
+                        contenidoHTML += '</ul>';
+                    }
+                    // Es un párrafo
+                    contenidoHTML += `<p>${linea}</p>`;
+                }
+            }
+        });
+        
+        // Cerrar lista si quedó abierta
+        if (contenidoHTML.includes('<ul>') && !contenidoHTML.includes('</ul>')) {
+            contenidoHTML += '</ul>';
+        }
+        
+        noticiaTextoElement.innerHTML = contenidoHTML;
+    }
+    
+    // Actualizar autor
+    const autorElement = noticiaElement.querySelector('.autor-noticia');
+    if (autorElement) {
+        autorElement.innerHTML = `<strong>Autor:</strong> ${autor}`;
+    }
+    
+    // Actualizar imagen
+    const imgElement = noticiaElement.querySelector('.imagen-noticia img');
+    if (imgElement) {
+        imgElement.src = imagen;
+        imgElement.alt = titulo;
+    }
+}
+// 12. Función para cargar noticias guardadas al iniciar la página
+function cargarNoticiasGuardadas() {
+    const noticiasGuardadas = JSON.parse(localStorage.getItem('noticiasCBTIS14')) || {};
+    
+    // Para cada noticia guardada, actualizar la página
+    Object.keys(noticiasGuardadas).forEach(numero => {
+        const noticia = noticiasGuardadas[numero];
+        actualizarNoticiaEnPagina(
+            parseInt(numero),
+            noticia.titulo,
+            noticia.contenido,
+            noticia.autor,
+            noticia.imagen
+        );
+    });
+}
+    // 13. Función para resetear una noticia a su estado original
+function resetearNoticia() {
+    const numeroNoticia = document.getElementById('tituloEditor').dataset.noticiaId;
+    
+    if (!confirm(`¿Estás seguro de que quieres restaurar la Noticia ${numeroNoticia} a su estado original? Se perderán los cambios guardados.`)) {
+        return;
+    }
+    
+    // Eliminar del localStorage
+    const noticiasGuardadas = JSON.parse(localStorage.getItem('noticiasCBTIS14')) || {};
+    delete noticiasGuardadas[numeroNoticia];
+    localStorage.setItem('noticiasCBTIS14', JSON.stringify(noticiasGuardadas));
+    
+    // Recargar la página para ver los cambios
+    alert("Noticia restaurada. La página se recargará...");
+    location.reload();
+}
+    
+    
+
+
+// -------------------------------------------------------- CONFIG CALENDARIO --------------------------------------
+const months = [
+    { name: "Enero", days: 31, month: 0 },
+    { name: "Febrero", days: 28, month: 1 },
+    { name: "Marzo", days: 31, month: 2 },
+    { name: "Abril", days: 30, month: 3 },
+    { name: "Mayo", days: 31, month: 4 },
+    { name: "Junio", days: 30, month: 5 },
+    { name: "Julio", days: 31, month: 6 }
+];
+
+// ---------- FESTIVIDADES OFICIALES SEP 2026 PARA MEDIA SUPERIOR ----------
+const officialEvents = {
+    "2026-01-01": "Año Nuevo",
+    "2026-01-06": "Día de Reyes",
+    "2026-02-02": "Día de la Candelaria",
+    "2026-03-16": "Natalicio de Benito Juárez",
+    "2026-03-30": "Inicio Vacaciones Semana Santa",
+    "2026-04-10": "Fin Vacaciones Semana Santa",
+    "2026-05-01": "Día del Trabajo",
+    "2026-07-18": "Inicio Vacaciones Verano"
+};
+
+let customEvents = {};
+
+// ---------- CALENDARIO ----------
+function buildCalendar() {
+    const container = document.getElementById("calendar-container");
+    container.innerHTML = "";
+
+    const daysOfWeek = ["Lun", "Mar", "Mié", "Jue", "Vie", "Sáb", "Dom"];
+
+    months.forEach(m => {
+        const monthDiv = document.createElement("div");
+        monthDiv.classList.add("month");
+        monthDiv.setAttribute("id", m.name.toLowerCase());
+        monthDiv.innerHTML = `<h2>${m.name} 2026</h2>`;
+
+        const dowDiv = document.createElement("div");
+        dowDiv.classList.add("days-of-week");
+        daysOfWeek.forEach(d => {
+            const dDiv = document.createElement("div");
+            dDiv.textContent = d;
+            dowDiv.appendChild(dDiv);
+        });
+        monthDiv.appendChild(dowDiv);
+
+        const firstDay = new Date(2026, m.month, 1).getDay();
+        const offset = firstDay === 0 ? 6 : firstDay - 1;
+
+        const daysDiv = document.createElement("div");
+        daysDiv.classList.add("days");
+
+        for (let i = 0; i < offset; i++) {
+            const emptyDiv = document.createElement("div");
+            emptyDiv.classList.add("day", "empty");
+            daysDiv.appendChild(emptyDiv);
+        }
+
+        for (let d = 1; d <= m.days; d++) {
+            let dateStr = `2026-${String(m.month + 1).padStart(2, "0")}-${String(d).padStart(2, "0")}`;
+            const dayDiv = document.createElement("div");
+            dayDiv.classList.add("day");
+            dayDiv.innerHTML = `<strong>${d}</strong>`;
+
+            if (officialEvents[dateStr]) {
+                dayDiv.innerHTML += `<div class="event">${officialEvents[dateStr]}</div>`;
+            }
+
+            if (customEvents[dateStr]) {
+                dayDiv.innerHTML += `<div class="event">${customEvents[dateStr]}</div>`;
+            }
+
+            daysDiv.appendChild(dayDiv);
+        }
+
+        monthDiv.appendChild(daysDiv);
+        container.appendChild(monthDiv);
+    });
+}
+// ---------- LOGIN ----------
+const ADMIN_PASSWORD = "12345";
+
+function login() {
+    const pass = document.getElementById("password").value;
+    if (pass === ADMIN_PASSWORD) {
+        sessionStorage.setItem("admin", "true");
+        mostrarAdmin();
+    } else {
+        alert("Contraseña incorrecta");
+    }
+}
+
+function logout() {
+    sessionStorage.removeItem("admin");
+    document.getElementById("adminBar").style.display = "none";
+    // No mostramos loginBox porque ya no existe
+}
+
+function mostrarAdmin() {
+    document.getElementById("adminBar").style.display = "block";
+    
+}
+
+
+
+// ---------- FORMULARIO EVENTOS ----------
+function showEventForm() {
+    document.getElementById("form-popup").style.display = "block";
+}
+
+function closeForm() {
+    document.getElementById("form-popup").style.display = "none";
+}
+
+function saveEvent() {
+    let date = document.getElementById("eventDate").value;
+    let text = document.getElementById("eventText").value;
+    if (!date || !text) return alert("Completa los campos");
+    customEvents[date] = text;
+    buildCalendar();
+    closeForm();
+}
+
+// ---------- EXPOCION DE FUNCIONES AL HTML ----------
+window.login = login;
+window.logout = logout;
+window.showEventForm = showEventForm;
+window.closeForm = closeForm;
+window.saveEvent = saveEvent;
+
+// --------------------------------------------BOTONES DE LA SECCIÓN PANEL DE OPCIÓN------------------------------------------------
+
+// Esta lógica debe estar fuera de onload para que los eventos se asignen tan pronto como el script se lea
+document.querySelector(".panel-opcion:nth-child(3)").onclick = function() {
+    document.getElementById("modalValoracion").style.display = "flex";
+};
+
+document.querySelector(".panel-opcion:nth-child(4)").onclick = function() {
+    document.getElementById("modalQuejas").style.display = "flex";
+};
+
+document.querySelector(".panel-opcion:nth-child(5)").onclick = function() {
+    document.getElementById("modalOpinion").style.display = "flex";
+};
+
+
+document.querySelectorAll(".cerrar").forEach(btn => {
+    btn.onclick = function() {
+        btn.parentElement.parentElement.style.display = "none";
+    };
+});
+
+
+// Cerrar modales al hacer clic fuera
+window.onclick = function(e){
+    if(e.target.classList.contains("modal")){
+        e.target.style.display = "none";
+    }
+};
+
+// Cerrar el modal de acceso cuando se hace clic en la X
+document.querySelector('#modalAcceso .cerrar').onclick = function() {
+    document.getElementById('modalAcceso').style.display = 'none';
+};
+
+//--------------------------VENTANA VAL0RACION DE DOCENTE------------------------------------
+
+var maestros = [
+ "ACEVEDO BELLO JUAN ANTONIO, ING.",
+ "ANTUNEZ ORTIZ DIANA LIZZETE, DR.",
+ "ARIZA MOTA SUSANA LEONOR, ING.",
+ "BAHENA WENCES JOSE, ING.",
+ "BARRIOS CASARRUBIAS ANDRES, M.A.",
+ "BELLO SERRANO FELIPE, LIC.",
+ "CANTOR JIMON ISAI",
+ "HERRERA GARCIA YASIR",
+ "JIMENEZ ALTAMIRANO ANTONIO, M.C.",
+ "LLUCK SOBERANIS DIANA ROSARIO, M.C.",
+ "MARTINEZ SAAVEDRA YAMMEL ANILU, DOC.",
+ "MELO MARTINEZ GUSTAVO, M.C.",
+ "MORALES MUÑOZ LORENA, LIC.",
+ "NÚÑEZ RESÉNDIZ LUCIA DANIELA, ING.",
+ "RETANA CHAPARRO JOSE CARLOS, ING.",
+ "REYES MENDEZ JESUS RAFAEL, LIC.",
+ "REYES SALAZAR FRANCISCA, C.P.",
+ "RIOS GALLARDO ROGELIO, M.C.",
+ "ROJAS NANDY ENRIQUE, ING.",
+ "ROSETE ALEMAN PABLO BENITO, ING.",
+ "SALAS OCAMPO ALFREDO, M.C.",
+ "SALGADO MORGAN ANTONIO, LIC.",
+ "SALMERON ASCENCIO EDGAR URIEL, M.C.",
+ "SANCHEZ CASTAÑEDA LUIS, ING.",
+ "SANTANA OLIVARES ISRAEL, ING.",
+ "SOLIS OLEA ALFREDO, M.C.",
+ "SOLIS OLEA MARCO ANTONIO, M.E.",
+ "SUCRE MENDEZ YARA ESTHER, ING.",
+ "CASTILLO AVILA IRVING JAIR, ING.",
+ "CASTREJON ANGLI JOAQUIN ANGEL, ING.",
+ "CATALAN CARDEÑO BALBINA, M.C.",
+ "CATALAN HERNANDEZ ANDRES G., ING.",
+ "DAVILA ZURITA FCO. NARCES, ING.",
+ "DE LOS SANTOS REYES LETICIA, LIC.",
+ "DIEGO BENITEZ MONICA EUGENIA, LIC.",
+ "ESPINOSA JAVIER RODRIGO, LIC.",
+ "FLORES GARCIA LETICIA, M.C.",
+ "GARCIA HERNANDEZ CESAR, ING.",
+ "GARCIA RAMIREZ HUGO, LIC.",
+ "GUZMAN CONTRERAS MIGUEL ANGEL, LIC.",
+ "HERNANDEZ AVILA SALVADOR, LIC."
+];
+
+var ratings = JSON.parse(localStorage.getItem("ratingsMaestros") || "{}");
+
+
+function guardar() {
+  localStorage.setItem("ratingsMaestros", JSON.stringify(ratings));
+}
+
+
+function mostrarLista(filtro) {
+  var cont = document.getElementById("listaMaestros");
+  cont.innerHTML = "";
+
+  for (var i = 0; i < maestros.length; i++) {
+    var nombre = maestros[i];
+
+    if (filtro && !nombre.toLowerCase().includes(filtro.toLowerCase())) {
+      continue;
+    }
+
+    var tarjeta = document.createElement("div");
+    tarjeta.className = "card";
+
+    var actual = ratings[nombre] || 0;
+
+    tarjeta.innerHTML = "<b>" + nombre + "</b><br>" +
+      crearEstrellas(nombre, actual);
+
+    cont.appendChild(tarjeta);
+  }
+}
+
+
+function crearEstrellas(nombre, rating) {
+  var html = "";
+  for (var i = 1; i <= 3; i++) {
+    var clase = (i <= rating) ? "star on" : "star";
+    html += "<span class='" + clase +
+            "' onclick='calificar(\"" + nombre + "\"," + i + ")'>✩</span>";
+  }
+  return html;
+}
+
+
+function calificar(nombre, valor) {
+  ratings[nombre] = valor;
+  guardar();
+  mostrarLista(document.getElementById("searchBox").value);
+  limpiarMensajes();
+}
+
+
+function buscarMaestro() {
+  var texto = document.getElementById("searchBox").value;
+  mostrarLista(texto);
+}
+
+
+
+
+
+function mostrarValoraciones() {
+  var mensaje = "=== TOP 3 MEJORES ===\n\n";
+  var top = obtenerTop3();
+
+  for (var i = 0; i < top.length; i++) {
+    mensaje += (i+1) + ". " + top[i].nombre + " (" + top[i].rating + "☆)\n";
+  }
+
+  mensaje += "\n=== TODAS LAS VALORACIONES ===\n\n";
+
+  for (var i = 0; i < maestros.length; i++) {
+    var n = maestros[i];
+    var r = ratings[n] || "Sin valorar";
+    mensaje += n + ": " + r + "\n";
+  }
+
+  alert(mensaje);
+}
+
+
+function obtenerTop3() {
+  var lista = [];
+
+  for (var i = 0; i < maestros.length; i++) {
+    var n = maestros[i];
+    var r = ratings[n] || 0;
+    lista.push({ nombre: n, rating: r });
+  }
+
+  lista.sort(function(a, b) { return b.rating - a.rating; });
+  return lista.slice(0, 3);
+}
+
+
+function borrarTodo() {
+  if (confirm("¿Seguro que deseas borrar TODAS las valoraciones?")) {
+    ratings = {};
+    guardar();
+    mostrarLista(""); 
+    limpiarMensajes();
+    document.getElementById("mensajeFinal").innerHTML = "Se borraron todas las valoraciones.";
+  }
+}
+
+
+function limpiarMensajes() {
+  document.getElementById("mensajeFinal").innerHTML = "";
+  document.getElementById("mensajeError").innerHTML = "";
+}
+
+
+function enviarValoraciones() {
+
+  let hayValoraciones = false;
+
+  for (let m of maestros) {
+    if (ratings[m]) {
+      hayValoraciones = true;
+      break;
+    }
+  }
+
+  limpiarMensajes();
+
+  if (!hayValoraciones) {
+    document.getElementById("mensajeError").innerHTML = "Falta completar: no has valorado ningún maestro.";
+    return;
+  }
+
+  guardar();
+  document.getElementById("mensajeFinal").innerHTML = "Tus valoraciones han sido enviadas.";
+  
+  
+}
+
+mostrarLista("");
+
+// ---------- ONLOAD: Inicialización de Swiper y Lógica Dependiente del DOM ----------
+window.onload = () => {
+
+    cargarNoticiasGuardadas();
+    
+    // ----------------------------------------------CARROUSEL DE IMAGENES EN EL INICIO---------------------------------
+    const swiper = new Swiper(".mySwiper", {
+        loop: true,
+        autoplay: {
+            delay: 2000,
+        },
+        pagination: {
+            el: ".swiper-pagination",
+            clickable: true,
+        },
+        navigation: {
+            nextEl: ".swiper-button-next",
+            prevEl: ".swiper-button-prev",
+        },
+    });
+
+
+    // ------------------------------------------------CARROUSEL DE NOTICIAS------------------------------------------------------------
+    const swiperNoticias = new Swiper(".swiperNoticias", {
+    loop: true,
+    spaceBetween: 25, /* Más espacio entre slides */
+    slidesPerView: 1, /* Por defecto 1 en móviles */
+    
+    pagination: {
+        el: ".swiper-pagination-noticias",
+        clickable: true,
+        dynamicBullets: true, /* Bullets dinámicos */
+    },
+    
+    autoplay: {
+        delay: 4000, /* Más tiempo para leer (4 segundos) */
+        disableOnInteraction: false,
+        pauseOnMouseEnter: true,
+    },
+    
+    breakpoints: {
+        // Cuando la pantalla es >= 768px
+        768: {
+            slidesPerView: 2, /* 2 slides en tablets */
+        },
+        // Cuando la pantalla es >= 1024px
+        1024: {
+            slidesPerView: 3, /* 3 slides en desktop */
+        }
+    },
+    
+    // Mejorar la experiencia de usuario
+    grabCursor: true, /* Cambia el cursor cuando arrastras */
+    centeredSlides: false,
+    speed: 600, /* Animación más suave */
+});
+
+    // Lógica de Calendario - SIEMPRE mostrar calendario
+buildCalendar();
+
+// Si ya estaba autenticado, mostrar la barra de admin
+if (sessionStorage.getItem("admin") === "true") {
+    mostrarAdmin();
+}
+// Nota: NO llamamos a mostrarLogin() porque quitamos el loginBox
+};   
+</script>
+
+<script>
+    // Referencias a los elementos del modal
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+
+    // Función para abrir el modal (llamada al hacer doble clic en la imagen)
+    function openLightbox(src) {
+        lightbox.style.display = "block";
+        lightboxImg.src = src;
+    }
+
+    // Función para cerrar el modal
+    function closeLightbox() {
+        lightbox.style.display = "none";
+    }
+
+    // Cierra el modal si se hace clic fuera de la imagen
+    lightbox.onclick = function(event) {
+        if (event.target !== lightboxImg) {
+            closeLightbox();
+        }
+    }
+    // Animación para los números de estadísticas
+function animarEstadisticas() {
+    const elementosNumero = document.querySelectorAll('.estadistica-numero');
+    
+    elementosNumero.forEach(elemento => {
+        const final = parseInt(elemento.getAttribute('data-count'));
+        let contador = 0;
+        const incremento = final / 50;
+        const duracion = 2000;
+        const intervalo = duracion / 50;
+        
+        const timer = setInterval(() => {
+            contador += incremento;
+            if (contador >= final) {
+                elemento.textContent = final + "+";
+                clearInterval(timer);
+            } else {
+                elemento.textContent = Math.floor(contador) + "+";
+            }
+        }, intervalo);
+        
+        elemento.classList.add('animated');
+    });
+}
+
+// Animación al hacer scroll
+function animarAlScroll() {
+    const elementos = document.querySelectorAll('.timeline-item, .estadistica-item, .galeria-item');
+    
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.style.animationPlayState = 'running';
+                
+                // Si es elemento de estadísticas, animar números
+                if (entry.target.classList.contains('estadistica-item')) {
+                    setTimeout(animarEstadisticas, 300);
+                }
+            }
+        });
+    }, { threshold: 0.2 });
+    
+    elementos.forEach(elemento => {
+        observer.observe(elemento);
+    });
+}
+
+// Inicializar animaciones cuando se carga la página
+document.addEventListener('DOMContentLoaded', function() {
+    animarAlScroll();
+    
+    // Pausar animaciones inicialmente
+    document.querySelectorAll('.timeline-item').forEach(item => {
+        item.style.animationPlayState = 'paused';
+    });
+});
+
+// Efecto parallax para el header
+window.addEventListener('scroll', function() {
+    const header = document.querySelector('.historia-header');
+    const scrolled = window.pageYOffset;
+    const rate = scrolled * 0.5;
+    
+    if (header) {
+        header.style.transform = `translateY(${rate}px)`;
+    }
+});
+</script>
+<script>
+    // Función para abrir y cerrar el panel
+function togglePanel() {
+    const panel = document.getElementById('panel');
+    
+    // Si el panel tiene la clase 'abierto', la quita (cierra).
+    // Si NO la tiene, la añade (abre).
+    panel.classList.toggle('abierto'); 
+}
+
+// Opcional: Cerrar el panel si se hace clic fuera de él
+document.addEventListener('click', function(event) {
+    const panel = document.getElementById('panel');
+    const boton = document.getElementById('hamburguesa-btn');
+    
+    // Verifica si el clic fue fuera del panel y fuera del botón
+    if (!panel.contains(event.target) && !boton.contains(event.target) && panel.classList.contains('abierto')) {
+        panel.classList.remove('abierto');
+    }
+});
+</script>
+</body>
+</html>
